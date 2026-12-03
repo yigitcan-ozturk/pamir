@@ -122,3 +122,8 @@ Technical criticism and additional public PX4 ULogs are welcome.
 ## Scope boundary
 
 PAMIR is focused on reliability, telemetry analysis, test/measurement, incident reconstruction, and mission assurance.
+
+
+## Contact and evaluation
+
+For technical collaboration or commercial evaluation, contact **info@pamilanga.com** or visit [PAMILANGA LIMITED](https://www.pamilanga.com). Please do not send confidential data before agreeing on an appropriate handling process.
